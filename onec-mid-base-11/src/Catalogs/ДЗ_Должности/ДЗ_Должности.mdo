@@ -10,7 +10,7 @@
   <name>ДЗ_Должности</name>
   <synonym>
     <key>ru</key>
-    <value>Д з должности</value>
+    <value>Должности</value>
   </synonym>
   <useStandardCommands>true</useStandardCommands>
   <inputByString>Catalog.ДЗ_Должности.StandardAttribute.Code</inputByString>
